@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on:
   - **Data pipelines**
-  - **Neural networks and machine learning algorithms**
+  - **Neural networks and machine learning**
   - **Data engineering**
   - **Data warehouses and lakehouses**
   - **Data flows**
